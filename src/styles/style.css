@@ -1,0 +1,75 @@
+/* Full-page container */
+.home-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  font-family: "Poppins", sans-serif;
+}
+
+/* Center card */
+.home-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  padding: 50px 70px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  color: #fff;
+  max-width: 500px;
+  width: 90%;
+}
+
+/* Title */
+.home-title {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #facc15; /* gold accent */
+}
+
+/* Subtitle */
+.home-subtitle {
+  font-size: 1.1rem;
+  color: #dbeafe;
+  margin-bottom: 40px;
+}
+
+/* Button */
+.home-button {
+  background: #10b981; /* green */
+  color: white;
+  border: none;
+  padding: 14px 40px;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.home-button:hover {
+  background: #059669;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(16, 185, 129, 0.4);
+}
+
+.home-button:active {
+  transform: translateY(1px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .home-card {
+    padding: 30px 40px;
+  }
+
+  .home-title {
+    font-size: 1.6rem;
+  }
+
+  .home-button {
+    font-size: 1rem;
+    padding: 12px 30px;
+  }
+}

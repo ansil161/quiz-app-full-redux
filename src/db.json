@@ -1,0 +1,79 @@
+{
+  "quizTitle": "JavaScript Basics Quiz",
+  "quizDescription": "Test your knowledge of fundamental JavaScript concepts.",
+  "category": "Programming",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which of the following is a JavaScript data type?",
+      "options": [
+        "Number",
+        "Float",
+        "Character",
+        "Double"
+      ],
+      "answer": "Number",
+      "difficulty": "easy"
+    },
+    {
+      "id": 2,
+      "question": "What is the correct syntax to print a message in the console in JavaScript?",
+      "options": [
+        "console.print('Hello World');",
+        "print.console('Hello World');",
+        "console.log('Hello World');",
+        "log.console('Hello World');"
+      ],
+      "answer": "console.log('Hello World');",
+      "difficulty": "easy"
+    },
+    {
+      "id": 3,
+      "question": "Which symbol is used for comments in JavaScript?",
+      "options": [
+        "// for single-line and /* */ for multi-line comments",
+        "# for single-line and ''' ''' for multi-line comments",
+        "-- for single-line and {} for multi-line comments",
+        "<!-- --> for single-line comments"
+      ],
+      "answer": "// for single-line and /* */ for multi-line comments",
+      "difficulty": "medium"
+    },
+    {
+      "id": 4,
+      "question": "Which method converts a JSON string to a JavaScript object?",
+      "options": [
+        "JSON.parse()",
+        "JSON.stringify()",
+        "JSON.convert()",
+        "JSON.toObject()"
+      ],
+      "answer": "JSON.parse()",
+      "difficulty": "medium"
+    },
+    {
+      "id": 5,
+      "question": "What will be the output of '2' + 2 in JavaScript?",
+      "options": [
+        "4",
+        "22",
+        "NaN",
+        "Error"
+      ],
+      "answer": "22",
+      "difficulty": "medium"
+    },
+    {
+      "id": 6,
+      "question": "Which keyword is used to declare a variable that cannot be reassigned?",
+      "options": [
+        "var",
+        "let",
+        "const",
+        "static"
+      ],
+      "answer": "const",
+      "difficulty": "hard"
+    }
+  ]
+}
